@@ -1,0 +1,14 @@
+package robo:turtle;
+
+interface sensor {
+    greet: func(name: string) -> string;
+    read-distance: func() -> f32;
+}
+
+world client {
+    import sensor;
+}
+
+world server {
+    export sensor;
+}
